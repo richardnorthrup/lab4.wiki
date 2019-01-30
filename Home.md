@@ -14,5 +14,8 @@ Google has a neural net framework called Tensor-Flow which could be of assistanc
 Hopefully the end product will be an AI that can play minesweeper perfectly or as close as mathematically possible. It could work with boards of various sizes and various numbers of mines. The interesting part is that I won't hardcode any directions on how to play the game, but will let it teach itself.  
 
 # 2)  
-[pic1](files/2s.png)  
-[pic1](files/roots.png)
+the files are in the code section. They are called roots.png and 2s.png  
+
+# 3)
+
+File is called hadamard.png
